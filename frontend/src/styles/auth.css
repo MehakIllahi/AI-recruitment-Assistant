@@ -1,0 +1,117 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--canvas, #f5f6fb);
+  padding: 24px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  background: var(--surface, #fff);
+  border: 1px solid var(--line, #e6e8f0);
+  border-radius: var(--radius-lg, 16px);
+  box-shadow: var(--shadow-lg, 0 18px 40px rgba(15, 23, 41, 0.12));
+  padding: 32px;
+}
+
+.auth-card h2 {
+  color: var(--ink, #0f1729);
+  margin-bottom: 4px;
+}
+
+.auth-subtitle {
+  color: var(--muted, #6b7280);
+  font-size: 13.5px;
+  margin-bottom: 20px;
+}
+
+.auth-card label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-soft, #4b5468);
+  margin: 14px 0 6px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line, #e6e8f0);
+  border-radius: var(--radius-sm, 8px);
+  font-size: 14px;
+  outline: none;
+}
+
+.auth-card input:focus {
+  border-color: var(--primary, #3452d9);
+  box-shadow: 0 0 0 3px var(--primary-ring, rgba(52, 82, 217, 0.18));
+}
+
+.auth-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 11px;
+  background: var(--primary, #3452d9);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm, 8px);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  background: var(--primary-dark, #2739a6);
+}
+
+.auth-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-switch {
+  margin-top: 16px;
+  font-size: 13px;
+  text-align: center;
+  color: var(--muted, #6b7280);
+}
+
+.auth-switch a {
+  color: var(--primary, #3452d9);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.auth-error {
+  background: var(--danger-soft, #fdeceb);
+  color: var(--danger, #dc2626);
+  border-radius: var(--radius-sm, 8px);
+  padding: 10px 12px;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.auth-role-toggle {
+  display: flex;
+  border: 1px solid var(--line, #e6e8f0);
+  border-radius: var(--radius-sm, 8px);
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.auth-role-toggle button {
+  flex: 1;
+  padding: 9px;
+  border: none;
+  background: var(--surface, #fff);
+  color: var(--ink-soft, #4b5468);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.auth-role-toggle button.active {
+  background: var(--primary, #3452d9);
+  color: #fff;
+}

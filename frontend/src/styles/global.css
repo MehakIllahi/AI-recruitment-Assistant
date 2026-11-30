@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: var(--canvas, #f5f6fb);
+  color: var(--ink-soft, #4b5468);
+}
+
+/* Bootstrap tables/buttons — quiet, professional overrides so the
+   handful of components still using Bootstrap classes match the
+   rest of the design system without needing markup changes. */
+
+.table {
+  --bs-table-bg: transparent;
+  border-radius: var(--radius-md, 12px);
+  overflow: hidden;
+}
+
+.table thead th {
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 600;
+  color: var(--muted, #6b7280);
+  background: var(--line-soft, #eef0f6) !important;
+  border-bottom: none;
+  padding: 14px 16px;
+}
+
+.table.table-dark thead th {
+  color: var(--muted, #6b7280);
+}
+
+.table tbody td {
+  padding: 14px 16px;
+  vertical-align: middle;
+  border-color: var(--line-soft, #eef0f6);
+  color: var(--ink-soft, #4b5468);
+}
+
+.table-hover tbody tr:hover {
+  background: var(--primary-soft, #eef1ff);
+}
+
+.btn {
+  border-radius: var(--radius-sm, 8px);
+  font-weight: 500;
+  padding: 8px 16px;
+}
+
+.btn-primary {
+  background: var(--primary, #3452d9);
+  border-color: var(--primary, #3452d9);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: var(--primary-dark, #2739a6);
+  border-color: var(--primary-dark, #2739a6);
+}
+
+.shadow {
+  box-shadow: var(--shadow-md, 0 6px 16px rgba(15, 23, 41, 0.08)) !important;
+}
+
+.badge {
+  font-weight: 500;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  letter-spacing: 0.01em;
+}
+
+.card {
+  border: 1px solid var(--line, #e6e8f0);
+  border-radius: var(--radius-md, 12px);
+}
+
+.form-control,
+.form-select {
+  border: 1px solid var(--line, #e6e8f0);
+  border-radius: var(--radius-sm, 8px);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary, #3452d9);
+  box-shadow: 0 0 0 3px var(--primary-ring, rgba(52, 82, 217, 0.18));
+}
+
+/*
+ * Wrap any wide table in <div className="table-scroll">…</div>.
+ * This div (not the page) becomes the horizontal-scroll boundary, so the
+ * rest of the page stays fixed and only the table area scrolls when its
+ * content is wider than the screen.
+ */
+.table-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: var(--radius-md, 12px);
+}
+
+.table-scroll table {
+  margin-bottom: 0;
+}

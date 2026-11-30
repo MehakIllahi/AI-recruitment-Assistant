@@ -1,0 +1,129 @@
+.profile-page {
+}
+
+.profile-card {
+  background: var(--surface, #fff);
+  border: 1px solid var(--line, #e6e8f0);
+  border-radius: var(--radius-lg, 16px);
+  padding: 32px;
+  box-shadow: var(--shadow-md, 0 6px 16px rgba(15, 23, 41, 0.08));
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.top img {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  border: 3px solid var(--primary-soft, #eef1ff);
+}
+
+.match {
+  display: inline-block;
+  background: var(--success-soft, #e9f9ef);
+  color: var(--success, #16a34a);
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin: 24px 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--line-soft, #eef0f6);
+}
+
+.skills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.skills span {
+  background: var(--primary-soft, #eef1ff);
+  color: var(--primary, #3452d9);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.resume {
+  background: var(--canvas, #f5f6fb);
+  border: 1px solid var(--line-soft, #eef0f6);
+  padding: 18px;
+  border-radius: var(--radius-sm, 8px);
+  max-height: 240px;
+  overflow: auto;
+  font-size: 14px;
+  color: var(--ink-soft, #4b5468);
+}
+
+.buttons {
+  display: flex;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.green,
+.blue,
+.red {
+  color: #fff;
+  padding: 11px 22px;
+  border: none;
+  border-radius: var(--radius-sm, 8px);
+  font-weight: 500;
+  font-size: 14px;
+  transition: filter 0.15s ease;
+}
+
+.buttons button:hover {
+  filter: brightness(0.92);
+}
+
+.green {
+  background: var(--success, #16a34a);
+}
+
+.blue {
+  background: var(--primary, #3452d9);
+}
+
+.red {
+  background: var(--danger, #dc2626);
+}
+
+.status-badge {
+  display: inline-block;
+  margin-top: 6px;
+  margin-right: 8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-shortlisted {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.status-rejected {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.status-review {
+  background: #fef3c7;
+  color: #d97706;
+}

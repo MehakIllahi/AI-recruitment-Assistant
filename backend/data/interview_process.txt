@@ -1,0 +1,48 @@
+Teleperformance Interview Process (2 Rounds)
+
+Teleperformance's hiring pipeline for this recruitment system runs on two
+interview rounds after initial AI/resume screening. Every job requisition
+follows the same two-round structure; there is no separate "manager
+discussion" or "offer release" round — the offer is generated automatically
+once Round 2 is passed.
+
+Stage 0: AI / Resume Screening (before any interview)
+- A candidate's resume is scored against the job description using a hybrid
+  AI model (semantic/FAISS match, skills match, experience, education, resume
+  quality, and an overall AI score).
+- Candidates scoring 70% or above overall are auto-shortlisted and become
+  eligible for Round 1. Candidates scoring 50-69% are flagged for manual HR
+  review and can still be approved into the pipeline by HR. Candidates below
+  50% are not shortlisted.
+- HR can also manually approve a borderline or reviewed candidate; an HR
+  approval carries the same eligibility as an AI shortlist and immediately
+  unlocks Round 1 scheduling for that candidate.
+
+Round 1: Technical / Role Interview
+- Focus: role-specific technical skills, problem-solving, and practical
+  experience relevant to the job (e.g. for a Python Developer role: Python,
+  REST APIs, SQL, debugging and system-design questions).
+- Conducted by an assigned interviewer, in person, over Google Meet, or Zoom.
+- Outcome: Passed, Failed, or Rescheduled.
+  - Passed -> candidate becomes eligible for Round 2.
+  - Failed -> the candidate is not eligible for a further interview for that
+    same job application; the application is closed out for that role.
+
+Round 2: HR / Final Interview
+- Focus: communication skills, cultural fit, customer-service aptitude,
+  availability, compensation expectations, and any final clarifying
+  questions from HR.
+- Only scheduled after Round 1 has been marked Passed for that same job
+  application.
+- Outcome: Passed or Failed.
+  - Passed -> the candidate is marked as Selected and an Offer Letter can be
+    generated for them immediately.
+  - Failed -> the candidate is not eligible for a further interview for that
+    same job application.
+
+Notes:
+- A candidate who fails a round for one job can still apply to a different
+  job and go through screening and interviews fresh for that role.
+- Interviews can be rescheduled (date/time/interviewer) without losing their
+  place in the pipeline; only a Pass/Fail outcome changes eligibility for the
+  next round.

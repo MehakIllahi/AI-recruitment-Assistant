@@ -1,0 +1,15 @@
+.chartBox {
+  background: var(--surface, #fff);
+  border: 1px solid var(--line, #e6e8f0);
+  padding: 22px;
+  border-radius: var(--radius-md, 12px);
+  box-shadow: var(--shadow-sm, 0 1px 2px rgba(15, 23, 41, 0.06));
+  height: 380px;
+}
+
+.chartBox h5 {
+  margin-bottom: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink, #0f1729);
+}

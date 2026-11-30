@@ -1,0 +1,97 @@
+.dashboardCards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 8px;
+}
+
+.cardBox {
+  background: var(--surface, #fff);
+  border: 1px solid var(--line, #e6e8f0);
+  border-top: 3px solid var(--primary, #3452d9);
+  border-radius: var(--radius-md, 12px);
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadow-sm, 0 1px 2px rgba(15, 23, 41, 0.06));
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.cardBox:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md, 0 6px 16px rgba(15, 23, 41, 0.08));
+}
+
+.cardBox h5 {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted, #6b7280);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cardBox h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--ink, #0f1729);
+}
+
+/* Namespaced (stat-*) so these never collide with unrelated .green/.blue/.red
+   button-color classes used elsewhere in the app (CandidateProfile.css,
+   aiScreening.css) — that collision was why cards used to render with an
+   invisible number on a solid color background. */
+
+.cardBox.stat-total {
+  border-top-color: var(--primary, #3452d9);
+}
+.cardBox.stat-total h2 {
+  color: var(--primary, #3452d9);
+}
+
+.cardBox.stat-shortlisted {
+  border-top-color: var(--success, #16a34a);
+}
+.cardBox.stat-shortlisted h2 {
+  color: var(--success, #16a34a);
+}
+
+.cardBox.stat-hr-review {
+  border-top-color: var(--info, #0891b2);
+}
+.cardBox.stat-hr-review h2 {
+  color: var(--info, #0891b2);
+}
+
+.cardBox.stat-rejected {
+  border-top-color: var(--danger, #dc2626);
+}
+.cardBox.stat-rejected h2 {
+  color: var(--danger, #dc2626);
+}
+
+.cardIcon {
+  font-size: 24px;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-sm, 8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--primary-soft, #eef1ff);
+}
+
+@media (max-width: 1200px) {
+  .dashboardCards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboardCards {
+    grid-template-columns: 1fr;
+  }
+}

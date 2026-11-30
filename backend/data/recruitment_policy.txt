@@ -1,0 +1,37 @@
+Teleperformance Recruitment Policy
+
+Screening thresholds:
+- Candidates need an overall AI match score of 70% or higher to be
+  auto-shortlisted for interviews.
+- Candidates scoring between 50% and 69% overall are marked "Borderline"
+  and routed to manual HR review rather than being auto-rejected. HR may
+  approve a borderline candidate, which grants the same interview
+  eligibility as an AI shortlist.
+- Candidates scoring below 50% overall are marked "Not Recommended" and are
+  not shortlisted by default.
+
+Experience and skills:
+- A minimum of 2 years of relevant experience is generally expected unless
+  the specific job posting states otherwise (e.g. entry-level roles).
+- Skill matching against the job's required skills list is a major factor
+  in the overall score; candidates should highlight all relevant tools,
+  languages, and frameworks on their resume.
+- Communication skills are mandatory for all roles, given Teleperformance's
+  customer-facing and business-process-outsourcing nature.
+- Relevant certifications are treated as a positive signal and can improve
+  a borderline case.
+
+Integrity:
+- Resumes must not contain fabricated experience, skills, or credentials.
+  Any discrepancy discovered during interviews or background checks can
+  result in disqualification at any stage, including after an offer has
+  been extended.
+
+Interview and offer flow:
+- Every candidate who reaches the interview stage goes through exactly two
+  rounds (see the interview process document): a Round 1 technical/role
+  interview and a Round 2 HR/final interview.
+- Failing either round ends that specific job application; the candidate is
+  not scheduled again for that same role, but may apply to other open roles.
+- Passing both rounds results in the candidate being marked as Selected and
+  becoming eligible for an offer letter.

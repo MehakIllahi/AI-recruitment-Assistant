@@ -1,0 +1,30 @@
+Teleperformance Hiring Guidelines — Skill Expectations by Role
+
+Python Developer:
+- Core: Python, FastAPI (or similar web framework), REST API design, SQL,
+  Git, Docker, CI/CD pipelines.
+- Soft skills: problem solving, debugging discipline, and clear written
+  communication (important for remote/distributed teams).
+- Nice-to-have: experience with cloud platforms (AWS/Azure/GCP), automated
+  testing, and message queues.
+
+Full Stack Developer:
+- Core: JavaScript/TypeScript, a modern frontend framework (React/Vue/
+  Angular), Node.js or an equivalent backend runtime, REST/GraphQL APIs,
+  relational or NoSQL databases, Git.
+- Soft skills: ability to work across the stack, comfort context-switching
+  between frontend and backend concerns, and clear documentation habits.
+
+General expectations across all technical roles:
+- Practical, hands-on experience is weighted more heavily than certifications
+  alone, though certifications are a positive signal for borderline cases.
+- Communication skills are mandatory for every role at Teleperformance,
+  given its customer-facing, business-process-outsourcing business model.
+- Candidates are evaluated using a hybrid score combining semantic resume-
+  to-job match, explicit skills match, years of experience, education
+  relevance, resume quality, and an overall AI-generated score.
+
+Adding a new role's guidelines:
+- Drop a new .txt file describing the role's expected skills into this
+  data/ folder and reload the knowledge base (POST /rag/load) — every .txt
+  file here is automatically chunked and indexed for the assistant.
